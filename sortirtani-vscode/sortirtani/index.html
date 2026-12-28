@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SortirTani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>SortirTani</h1>Urutkan data lahan dan bandingkan Merge Sort rekursif dengan iteratif.</header>
+<main>
+<section>
+<h2>Urutkan data</h2>
+<label>Atribut <select id="key">
+</select>
+</label>
+<label>Urutan <select id="dir">
+<option value="1">Terkecil dulu</option>
+<option value="-1">Terbesar dulu</option>
+</select>
+</label>
+<label>Versi <select id="ver">
+<option value="r">Rekursif</option>
+<option value="i">Iteratif</option>
+</select>
+</label>
+<button id="go">Urutkan data</button>
+<p class="mut">Data bawaan: Crop_recommendation.csv. Ganti dengan CSV berkolom sama: <input type="file" id="file" accept=".csv">
+</p>
+<p id="info">
+</p>
+<div class="scroll">
+<table id="tbl">
+</table>
+</div>
+</section>
+<section>
+<h2>Uji running time</h2>
+<label>Kondisi data <select id="cond">
+<option value="acak">Acak</option>
+<option value="hampir">Hampir terurut</option>
+<option value="urut">Sudah terurut</option>
+<option value="buruk">Terburuk (rekursif)</option>
+</select>
+</label>
+<button id="bench">Jalankan uji</button> <span id="stat" class="mut">
+</span>
+<canvas id="c" width="960" height="380" role="img" aria-label="Grafik running time">
+</canvas>
+<p>
+<b style="color:var(--a)">● Rekursif</b> &nbsp; <b style="color:var(--b)">● Iteratif</b> (waktu dalam ms, datar: jumlah data)</p>
+<div class="scroll">
+<table id="res">
+</table>
+</div>
+</section>
+</main>
+<script src="data.js">
+</script>
+<script src="mergesort.js">
+</script>
+<script src="benchmark.js">
+</script>
+<script src="app.js">
+</script>
+</body>
+</html>
